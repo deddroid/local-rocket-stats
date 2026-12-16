@@ -155,6 +155,23 @@ impl ksni::Tray for Tray {
             .into(),
         );
         items.push(item(t(l, T::OpenLog), Action::OpenLog));
+        items.push(
+            SubMenu {
+                label: t(l, T::About).into(),
+                submenu: vec![
+                    StandardItem {
+                        label: super::name_version(),
+                        enabled: false,
+                        ..Default::default()
+                    }
+                    .into(),
+                    item(t(l, T::GithubPage), Action::OpenRepository),
+                    item(t(l, T::ReportIssue), Action::ReportIssue),
+                ],
+                ..Default::default()
+            }
+            .into(),
+        );
         items.push(MenuItem::Separator);
         items.push(item(t(l, T::Quit), Action::Quit));
         items

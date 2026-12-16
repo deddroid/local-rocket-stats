@@ -28,6 +28,8 @@ pub enum Action {
     ToggleAutostart,
     SetLang(Option<Lang>),
     OpenLog,
+    OpenRepository,
+    ReportIssue,
     Quit,
 }
 
@@ -87,6 +89,11 @@ impl View {
     }
 }
 
+/// Name and version, the first (not clickable) line of the About submenu.
+pub fn name_version() -> String {
+    format!("Local Rocket Stats {}", env!("CARGO_PKG_VERSION"))
+}
+
 pub fn perform(rt: &Arc<Runtime>, action: Action) {
     match action {
         Action::OpenDashboard => runtime::open(&runtime::dashboard_url(rt.port, "/")),
@@ -109,6 +116,8 @@ pub fn perform(rt: &Arc<Runtime>, action: Action) {
         }
         Action::SetLang(lang) => rt.update_settings(|s| s.lang = lang),
         Action::OpenLog => runtime::open(&crate::settings::log_path().to_string_lossy()),
+        Action::OpenRepository => runtime::open(crate::REPOSITORY_URL),
+        Action::ReportIssue => runtime::open(crate::NEW_ISSUE_URL),
         Action::Quit => {
             logln!("Quit from the tray");
             std::process::exit(0);

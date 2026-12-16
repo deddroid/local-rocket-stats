@@ -3,6 +3,11 @@
 
 pub mod logging;
 
+/// Project page on GitHub, shown in the tray menu and in the dashboard's About section.
+pub const REPOSITORY_URL: &str = env!("CARGO_PKG_REPOSITORY");
+/// Page that opens a new issue on GitHub.
+pub const NEW_ISSUE_URL: &str = concat!(env!("CARGO_PKG_REPOSITORY"), "/issues/new");
+
 pub mod collector;
 pub mod db;
 pub mod gamedata;

@@ -72,6 +72,18 @@ fn build_menu(v: &View) -> (Menu, HashMap<MenuId, Action>) {
     let log = MenuItem::new(t(l, T::OpenLog), true, None);
     let _ = menu.append(&log);
     actions.insert(log.id().clone(), Action::OpenLog);
+
+    let about = Submenu::new(t(l, T::About), true);
+    let _ = about.append(&MenuItem::new(super::name_version(), false, None));
+    for (label, action) in [
+        (t(l, T::GithubPage), Action::OpenRepository),
+        (t(l, T::ReportIssue), Action::ReportIssue),
+    ] {
+        let it = MenuItem::new(label, true, None);
+        let _ = about.append(&it);
+        actions.insert(it.id().clone(), action);
+    }
+    let _ = menu.append(&about);
     let _ = menu.append(&PredefinedMenuItem::separator());
     let quit = MenuItem::new(t(l, T::Quit), true, None);
     let _ = menu.append(&quit);

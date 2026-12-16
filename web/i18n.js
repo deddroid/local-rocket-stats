@@ -39,6 +39,12 @@ const STRINGS = {
     // Required by the Epic Games Fan Content Policy (official wording).
     disclaimer: "Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.",
     footer_local: "Local Rocket Stats reads only data on this computer: nothing is sent online.",
+
+    about: "About", version: "Version", license: "License", credits: "Credits",
+    github_page: "GitHub page", report_issue: "Report a problem",
+    about_desc: "Match-by-match Rocket League stats and MMR tracker that reads the game's local data.",
+    credits_ranks: "Rank thresholds: Tracker Network data via eloascend.com.",
+    not_affiliated: "Unofficial Rocket League fan project, not affiliated with or endorsed by Psyonix or Epic Games.",
   },
   it: {
     conn_game: "Gioco connesso", conn_match: "In partita", conn_off: "Gioco non connesso", conn_app: "App non raggiungibile",
@@ -76,6 +82,12 @@ const STRINGS = {
     o_w: "{n}V", o_l: "{n}S", o_streak_w: "{n}V di fila", o_streak_l: "{n}S di fila",
     disclaimer: "Alcuni dei materiali utilizzati sono marchi commerciali e/od opere protette dal diritto d'autore di Epic Games, Inc. Tutti i diritti di Epic sono riservati. Questi materiali non sono ufficiali e non sono approvati da Epic.",
     footer_local: "Local Rocket Stats legge solo dati presenti su questo computer: nulla viene inviato online.",
+
+    about: "Informazioni", version: "Versione", license: "Licenza", credits: "Crediti",
+    github_page: "Pagina GitHub", report_issue: "Segnala un problema",
+    about_desc: "Statistiche e MMR di Rocket League partita per partita, dai dati locali del gioco.",
+    credits_ranks: "Soglie dei ranghi: dati Tracker Network via eloascend.com.",
+    not_affiliated: "Progetto amatoriale non ufficiale per Rocket League, non affiliato né approvato da Psyonix o Epic Games.",
   },
 };
 

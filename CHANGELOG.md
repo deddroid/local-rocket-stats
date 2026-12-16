@@ -4,6 +4,15 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- **About** section at the bottom of the dashboard settings: version, what the app does,
+  GitHub page, "Report a problem" link, license, credits and the non-affiliation note.
+- **About** submenu in the tray, before "Quit": name and version, GitHub page and
+  "Report a problem".
+
 ## [0.1.0] - 2026-10-22
 
 First release.
@@ -29,4 +38,5 @@ First release.
 - `simulate` command: a fake game to try the app without Rocket League.
 - Migration of the database of the first (Python) prototype.
 
+[Unreleased]: https://github.com/deddroid/local-rocket-stats/compare/v0.1.0...HEAD
 [0.1.0]: https://github.com/deddroid/local-rocket-stats/releases/tag/v0.1.0
