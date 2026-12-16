@@ -116,6 +116,9 @@ impl App {
             .clone();
         json!({
             "version": env!("CARGO_PKG_VERSION"),
+            "license": env!("CARGO_PKG_LICENSE"),
+            "repository": crate::REPOSITORY_URL,
+            "new_issue": crate::NEW_ISSUE_URL,
             "playlists": PLAYLISTS.iter().map(|(k, v)| (k.to_string(), json!(v))).collect::<serde_json::Map<_, _>>(),
             "ranked": RANKED,
             "arenas": ARENAS.iter().map(|(k, v)| (k.to_string(), json!(v))).collect::<serde_json::Map<_, _>>(),

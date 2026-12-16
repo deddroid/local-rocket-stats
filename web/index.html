@@ -100,6 +100,22 @@
       <label><span data-i18n="session_gap">Session gap</span>
         <input id="s-gap" type="number" min="5" step="5">
       </label>
+      <section class="about" aria-labelledby="about-title">
+        <h3 id="about-title" data-i18n="about">About</h3>
+        <div>
+          <strong>Local Rocket Stats</strong>
+          <p class="muted" data-i18n="about_desc"></p>
+        </div>
+        <div class="about-list">
+          <div class="about-row"><span data-i18n="version">Version</span><span id="about-version"></span></div>
+          <div class="about-row"><span data-i18n="license">License</span><span id="about-license"></span></div>
+          <a class="about-row link" id="about-repo" target="_blank" rel="noopener" data-i18n="github_page">GitHub page</a>
+          <a class="about-row link" id="about-issue" target="_blank" rel="noopener" data-i18n="report_issue">Report a problem</a>
+          <div class="about-row"><span data-i18n="credits">Credits</span><span>deddroid · Claude (Anthropic)</span></div>
+        </div>
+        <p class="muted small" data-i18n="credits_ranks"></p>
+        <p class="muted small" data-i18n="not_affiliated"></p>
+      </section>
       <div class="actions">
         <button value="cancel" class="btn ghost" formnovalidate data-i18n="cancel">Cancel</button>
         <button value="save" class="btn" data-i18n="save">Save</button>

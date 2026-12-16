@@ -302,6 +302,10 @@ function openSettings() {
   $("#s-lang").value = state.meta.lang_auto ? "" : state.meta.lang;
   $("#s-me").value = state.meta.me_ids.join("\n");
   $("#s-gap").value = state.meta.session_gap_min;
+  $("#about-version").textContent = state.meta.version;
+  $("#about-license").textContent = state.meta.license;
+  $("#about-repo").href = state.meta.repository;
+  $("#about-issue").href = state.meta.new_issue;
   // Suggest the most frequent ids: one of them is almost certainly you.
   const freq = new Map();
   for (const m of state.matches) for (const p of m.players ?? []) {
